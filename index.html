@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#f8f2ec">
+  <title>Undangan Pernikahan — Nama Mempelai</title>
+  <meta name="description" content="Undangan pernikahan Nama Mempelai. Dengan penuh sukacita kami mengundang Anda.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600&family=Playfair+Display:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="cover" id="cover">
+    <div class="cover-glow"></div>
+    <p class="eyebrow">THE WEDDING OF</p>
+    <h1><span data-bride>Nama Wanita</span><i>&</i><span data-groom>Nama Pria</span></h1>
+    <div class="cover-art" aria-label="Ilustrasi pasangan pengantin">
+      <svg viewBox="0 0 360 280" role="img" aria-labelledby="coupleTitle">
+        <title id="coupleTitle">Ilustrasi pasangan pengantin dewasa</title>
+        <ellipse cx="180" cy="260" rx="125" ry="12" fill="#d9c8b9" opacity=".45"/>
+        <!-- bride dress -->
+        <path d="M93 252 Q104 190 123 154 L145 133 L178 150 L199 252Z" fill="#fffdf9" stroke="#d9c9bb" stroke-width="2"/>
+        <path d="M124 154 Q145 174 178 150 L190 252 L108 252Z" fill="#f4e9e1"/>
+        <path d="M127 145 Q141 130 157 143 L167 161 Q144 173 121 158Z" fill="#f1d9d2"/>
+        <!-- bride veil -->
+        <path d="M116 87 Q79 115 89 188 Q104 169 132 143 L158 96Z" fill="#fff" opacity=".65" stroke="#e6d8cf"/>
+        <circle cx="142" cy="91" r="25" fill="#d99d7d"/>
+        <path d="M117 89 Q116 55 145 58 Q173 60 169 93 Q159 76 144 76 Q130 77 117 89Z" fill="#4b3732"/>
+        <path d="M119 96 Q141 113 165 96" fill="none" stroke="#b87560" stroke-width="2"/>
+        <circle cx="134" cy="91" r="2" fill="#49352f"/><circle cx="151" cy="91" r="2" fill="#49352f"/>
+        <path d="M136 103 Q143 110 151 103" fill="none" stroke="#9e5f56" stroke-width="2" stroke-linecap="round"/>
+        <path d="M126 119 Q143 130 159 119 L165 143 Q143 155 120 141Z" fill="#d99d7d"/>
+        <!-- groom suit -->
+        <path d="M184 252 L192 153 Q211 132 239 139 Q267 146 278 252Z" fill="#34414a"/>
+        <path d="M204 145 L229 166 L248 143 L238 202 L216 202Z" fill="#fffdf9"/>
+        <path d="M229 166 L239 181 L248 166 L240 213 L226 213Z" fill="#b77b68"/>
+        <circle cx="233" cy="91" r="26" fill="#bd8065"/>
+        <path d="M207 88 Q207 55 236 57 Q263 58 261 89 Q247 73 231 75 Q219 75 207 88Z" fill="#332b29"/>
+        <circle cx="224" cy="92" r="2" fill="#382c28"/><circle cx="242" cy="92" r="2" fill="#382c28"/>
+        <path d="M225 105 Q234 111 243 104" fill="none" stroke="#814d43" stroke-width="2" stroke-linecap="round"/>
+        <path d="M218 119 Q233 128 249 118 L252 143 Q233 153 214 141Z" fill="#bd8065"/>
+        <!-- bouquet -->
+        <path d="M117 164 Q126 181 143 190" fill="none" stroke="#71866b" stroke-width="4"/>
+        <circle cx="115" cy="159" r="9" fill="#e9aeb1"/><circle cx="128" cy="157" r="8" fill="#f5d4cf"/><circle cx="121" cy="147" r="8" fill="#fff0e8"/>
+        <path d="M116 170 L135 188" stroke="#71866b" stroke-width="3"/>
+        <g fill="#c8a67d"><circle cx="63" cy="87" r="3"/><circle cx="291" cy="65" r="3"/><circle cx="300" cy="123" r="2"/><circle cx="75" cy="135" r="2"/></g>
+        <g fill="none" stroke="#c9a98b" stroke-width="1.5" opacity=".8"><path d="M54 108q10-13 20 0q-10 13-20 0Z"/><path d="M282 95q10-13 20 0q-10 13-20 0Z"/></g>
+      </svg>
+    </div>
+    <p class="cover-sub">Kepada Yth. Bapak/Ibu/Saudara/i</p>
+    <p class="guest" id="guestName">Tamu Undangan</p>
+    <button class="primary-btn" id="openInvite">Buka Undangan <span>✦</span></button>
+    <p class="small-note">Mohon doa restu untuk hari bahagia kami</p>
+  </div>
+
+  <main id="invitation" class="hidden">
+    <section class="hero section">
+      <p class="eyebrow">ASSALAMUALAIKUM / SALAM SEJAHTERA</p>
+      <p class="intro">Dengan penuh rasa syukur dan kebahagiaan, kami mengundang Anda untuk hadir dan memberikan doa restu pada pernikahan kami.</p>
+      <h2><span data-bride>Nama Wanita</span><small>&</small><span data-groom>Nama Pria</span></h2>
+      <p class="date-line" data-date-text>Sabtu, 20 Juni 2027</p>
+      <div class="ornament">❦</div>
+    </section>
+
+    <section class="countdown-section section">
+      <p class="eyebrow">COUNTING DOWN TO OUR DAY</p>
+      <h3>Menuju Hari Bahagia</h3>
+      <div class="countdown" aria-label="Hitung mundur">
+        <div><strong id="days">000</strong><span>Hari</span></div>
+        <div><strong id="hours">00</strong><span>Jam</span></div>
+        <div><strong id="minutes">00</strong><span>Menit</span></div>
+        <div><strong id="seconds">00</strong><span>Detik</span></div>
+      </div>
+    </section>
+
+    <section class="event section">
+      <p class="eyebrow">SAVE THE DATE</p>
+      <h3>Rangkaian Acara</h3>
+      <div class="event-card">
+        <div class="event-icon">♡</div>
+        <h4>Akad / Pemberkatan</h4>
+        <p class="event-date" data-date-text>Sabtu, 20 Juni 2027</p>
+        <p data-ceremony-time>09.00 WIB – selesai</p>
+        <div class="thin-line"></div>
+        <h4>Resepsi</h4>
+        <p data-reception-time>11.00 – 14.00 WIB</p>
+        <p class="venue" data-venue>Nama Gedung / Tempat Acara</p>
+        <p class="address" data-address>Alamat lengkap lokasi acara, Kota</p>
+        <a class="map-link" id="mapLink" href="https://maps.google.com" target="_blank" rel="noopener">Lihat Lokasi di Google Maps ↗</a>
+      </div>
+    </section>
+
+    <section class="gallery section">
+      <p class="eyebrow">OUR MOMENTS</p>
+      <h3>Galeri Bahagia</h3>
+      <p class="gallery-note">Ganti kotak foto ini dengan foto prewedding kalian.</p>
+      <div class="photo-grid">
+        <div class="photo photo-one"><span>Our story</span></div>
+        <div class="photo photo-two"><span>Forever</span></div>
+        <div class="photo photo-three"><span>Together</span></div>
+      </div>
+    </section>
+
+    <section class="closing section">
+      <div class="ornament">✧</div>
+      <p>Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Anda berkenan hadir untuk memberikan doa restu.</p>
+      <p class="closing-thanks">Terima kasih atas doa dan kasih sayangnya.</p>
+      <h2><span data-bride>Nama Wanita</span> <small>&</small> <span data-groom>Nama Pria</span></h2>
+      <p class="eyebrow">WITH LOVE</p>
+    </section>
+    <footer>Made with ♡ for our special day</footer>
+  </main>
+
+  <button class="music-toggle hidden" id="musicToggle" aria-label="Matikan musik">♫ <span>Musik</span></button>
+  <script src="script.js"></script>
+</body>
+</html>
